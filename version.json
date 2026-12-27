@@ -1,7 +1,7 @@
 {
- "code": 27,
- "name": "Beta 0.002",
- "file": "SideHome-Beta-0.002.apk",
- "sha256": "deddc809d1841fdbe0618849fa2558a14f86d5e47b672ec475ca5c51507c490f",
- "notes": "• 하단 줄과 우측 버튼 사이 간격 2배"
+ "code": 28,
+ "name": "Beta 0.003",
+ "file": "SideHome-Beta-0.003.apk",
+ "sha256": "de6950ef91b3ab348c491a69f4e659fb5b5f5937baaeb99963180cadd36ae7de",
+ "notes": "• 우측 앱 버튼의 아이콘과 이름 간격을 묶음 버튼과 똑같이 맞췄어요"
 }
