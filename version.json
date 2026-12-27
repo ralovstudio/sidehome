@@ -1,7 +1,7 @@
 {
- "code": 23,
- "name": "1.22",
- "file": "SideHome-1.22.apk",
- "sha256": "d345e0d31b6c9db21ee9260dd8c13062e4dac00f0c4c77510d095fb01ef70f9a",
- "notes": "• 톱니바퀴를 시계 윗선에 맞췄어요"
+ "code": 24,
+ "name": "1.23",
+ "file": "SideHome-1.23.apk",
+ "sha256": "337c0bf22821da677fe66aa8df2149c78b6be0e8bfed86013673c8949f661c66",
+ "notes": "• 앱을 빼거나 다른 버튼으로 옮기면, 목록이 열린 채로 그 앱만 빠져요"
 }
