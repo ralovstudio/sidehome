@@ -1,7 +1,7 @@
 {
- "code": 30,
- "name": "Beta 0.005",
- "file": "SideHome-Beta-0.005.apk",
- "sha256": "0dbc5b65beb83cc4104ff18c021e77822b0c90a4b05dadae0cf4372e8824df11",
- "notes": "• 설정에 우측 버튼 모노톤 켜고 끄기"
+ "code": 31,
+ "name": "Beta 0.006",
+ "file": "SideHome-Beta-0.006.apk",
+ "sha256": "755f3d4163a5801a039959b7f04098307a1631b69ae083ce638a3e954da8299e",
+ "notes": "• 하단 버튼이 모노톤일 때 흰 버튼으로"
 }
