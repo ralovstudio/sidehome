@@ -1,7 +1,7 @@
 {
- "code": 22,
- "name": "1.21",
- "file": "SideHome-1.21.apk",
- "sha256": "cd06f67341973fc9722ae7e816a3c870d189b17f12db634685c926a6e9715a5c",
- "notes": "• 버튼 오른쪽 여백을 2배로 늘렸어요"
+ "code": 23,
+ "name": "1.22",
+ "file": "SideHome-1.22.apk",
+ "sha256": "d345e0d31b6c9db21ee9260dd8c13062e4dac00f0c4c77510d095fb01ef70f9a",
+ "notes": "• 톱니바퀴를 시계 윗선에 맞췄어요"
 }
