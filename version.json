@@ -1,7 +1,7 @@
 {
- "code": 40,
- "name": "1.0",
- "file": "SideHome-1.0.apk",
- "sha256": "ab497a33209318d8d5ad85ea8d979d58ef3726b57d21d7a05bb6043aac8b577d",
- "notes": "• 공식 버전 1.0\n• 앱 용량 60% 이상 줄이고 메모리 사용도 줄였어요\n• 이전 버전이 남긴 캐시와 기록을 자동으로 정리해요"
+ "code": 41,
+ "name": "1.1",
+ "file": "SideHome-1.1.apk",
+ "sha256": "a64745dbf0cedc86d0467bd3ece7f59ae4340082cb09f4eeeab91ceb3ec42ed5",
+ "notes": "• 검색창을 모두 화면 아래로\n• 위로 밀어 앱 목록을 열면 바로 키보드가 떠요"
 }
