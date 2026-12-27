@@ -1,7 +1,7 @@
 {
- "code": 25,
- "name": "1.24",
- "file": "SideHome-1.24.apk",
- "sha256": "def64e3973c440b54b216cf0251760775158664ac9c3d849bcfead1194e5aee8",
- "notes": "• 폴드를 펼치면 왼쪽은 위젯, 오른쪽은 홈 화면이 나와요\n• 접으면 원래 한 화면으로 돌아와요"
+ "code": 26,
+ "name": "Beta 0.001",
+ "file": "SideHome-Beta-0.001.apk",
+ "sha256": "ae82dce3a5ee1a8ae521bb7ce3fe0ffe0ef6b26c7eff1783b31d5a6394e521fb",
+ "notes": "• 전체 점검: 오류 수정, 앱 목록과 위젯 화면이 더 빨리 열려요\n• 검색: 중간 단어, 초성, 한글로 영어 이름 찾기\n• 버전 번호를 새로 시작해요"
 }
