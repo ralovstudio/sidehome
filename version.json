@@ -1,7 +1,7 @@
 {
- "code": 31,
- "name": "Beta 0.006",
- "file": "SideHome-Beta-0.006.apk",
- "sha256": "755f3d4163a5801a039959b7f04098307a1631b69ae083ce638a3e954da8299e",
- "notes": "• 하단 버튼이 모노톤일 때 흰 버튼으로"
+ "code": 32,
+ "name": "Beta 0.007",
+ "file": "SideHome-Beta-0.007.apk",
+ "sha256": "2587823b7b2fc0dbadf23bcba67e2663d0a812421fd99c15d66856b68bdeb967",
+ "notes": "• 전체 점검: 큰 글씨에서 이름과 시계가 잘리거나 겹치던 문제, 우측 버튼이 많을 때 톱니를 가리던 문제 수정"
 }
