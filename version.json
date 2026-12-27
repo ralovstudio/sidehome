@@ -1,7 +1,7 @@
 {
- "code": 35,
- "name": "Beta 0.010",
- "file": "SideHome-Beta-0.010.apk",
- "sha256": "cfe671619f0dacd44994fbab03a58d2fcc23488a7d127a99e90889b5ada711fb",
- "notes": "• 폴드를 펼치면 가로로 시작하고, 세로로 돌리면 세로로 따라가요"
+ "code": 36,
+ "name": "Beta 0.011",
+ "file": "SideHome-Beta-0.011.apk",
+ "sha256": "f506de0be97b709ff1f1735d581ffc1086c7d2300b70edcc234c6cea5cf5a6bc",
+ "notes": "• 하단 앱: 흰 원에 로고만, 앱의 포인트 컬러로 자동 변경\n• 설정 > 하단 아이콘 모양에서 모노톤, 원래 아이콘으로도 선택"
 }
