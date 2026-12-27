@@ -1,7 +1,7 @@
 {
- "code": 17,
- "name": "1.16",
- "file": "SideHome-1.16.apk",
- "sha256": "12951c30f36e3ac8b995ac28147a52c570e284dbdf1a0481dc392d3469ebebde",
- "notes": "• 하단 아이콘을 4/5 크기로 줄였어요"
+ "code": 18,
+ "name": "1.17",
+ "file": "SideHome-1.17.apk",
+ "sha256": "802a8e06ffbd4b7bef2e8c60b7261df9a87d6213ee6fea4d0ed77183cb84f11a",
+ "notes": "• 펼친 줄의 + 는 평소에 숨고, 앱을 꾹 눌러 이동 상태가 되면 나와요\n• 이동 상태에서 앱을 누르면 메뉴가 나와요"
 }
