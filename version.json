@@ -1,7 +1,7 @@
 {
- "code": 6,
- "name": "1.5",
- "file": "SideHome-1.5.apk",
- "sha256": "5e10244c5a45b67b2d0fc296917e8bfb3fa159ff9d8a9d6f1d65ddda16118f6f",
- "notes": "앱 안에서 업데이트할 수 있어요."
+ "code": 7,
+ "name": "1.6",
+ "file": "SideHome-1.6.apk",
+ "sha256": "5da60013aedf959504a9c0188d25e1abc3bfec46ad825843ffc89ef0626a117d",
+ "notes": "• 하단 버튼이 바로 나와요\n• 빈 곳을 길게 눌러 버튼 추가 (아이콘 160개)\n• 앱 순서 바꾸기, 자동 분류\n• 하단 앱에 알림 숫자\n• 오른쪽으로 밀면 위젯 페이지\n• 날씨를 누르면 더 웨더 채널"
 }
