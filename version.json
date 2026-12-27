@@ -1,7 +1,7 @@
 {
- "code": 38,
- "name": "Beta 0.013",
- "file": "SideHome-Beta-0.013.apk",
- "sha256": "f4091813ad3dfeb6f72fb26610c400ee2ed97333ebfd0ae4a9077439a602e9b6",
- "notes": "• 설정 화면을 새로 디자인하고 순서를 정리\n• 시계와 날씨를 따로 켜고 끄기"
+ "code": 39,
+ "name": "Beta 0.014",
+ "file": "SideHome-Beta-0.014.apk",
+ "sha256": "372342b70ba0e4b85fe4fc9f13790f31bf86e41f714c85bd50cd73d51f0a76fe",
+ "notes": "• 바탕을 꾹 누르면 시간과 날씨 아래에 설정 아이콘이 바로 떠요\n• 시간과 날씨는 눈 버튼으로 숨기고 보이기"
 }
