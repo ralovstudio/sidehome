@@ -1,7 +1,7 @@
 {
- "code": 29,
- "name": "Beta 0.004",
- "file": "SideHome-Beta-0.004.apk",
- "sha256": "4766c086c2ebfdce5d944da4fd52addd713942313cea733079c2680785dc3e3c",
- "notes": "• 우측 버튼끼리의 간격 3/4\n• 톱니 왼쪽에 내 파일 버튼"
+ "code": 30,
+ "name": "Beta 0.005",
+ "file": "SideHome-Beta-0.005.apk",
+ "sha256": "0dbc5b65beb83cc4104ff18c021e77822b0c90a4b05dadae0cf4372e8824df11",
+ "notes": "• 설정에 우측 버튼 모노톤 켜고 끄기"
 }
