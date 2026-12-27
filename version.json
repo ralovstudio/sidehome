@@ -1,7 +1,7 @@
 {
- "code": 32,
- "name": "Beta 0.007",
- "file": "SideHome-Beta-0.007.apk",
- "sha256": "2587823b7b2fc0dbadf23bcba67e2663d0a812421fd99c15d66856b68bdeb967",
- "notes": "• 전체 점검: 큰 글씨에서 이름과 시계가 잘리거나 겹치던 문제, 우측 버튼이 많을 때 톱니를 가리던 문제 수정"
+ "code": 33,
+ "name": "Beta 0.008",
+ "file": "SideHome-Beta-0.008.apk",
+ "sha256": "dea88e301f0a615f0b93eec462f9093ffac5f9a489c7e73c4899e920eb36e1c8",
+ "notes": "• 시계 끝자리가 안 보이던 문제 수정"
 }
