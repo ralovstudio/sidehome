@@ -1,7 +1,7 @@
 {
- "code": 49,
- "name": "1.9",
- "file": "SideHome-1.9.apk",
- "sha256": "6acff506a8dbcb7c74506c0e7b7d052409640f045476d83b47828d819fee6128",
- "notes": "• 홈 위젯을 누를 때 깜빡이던 문제 수정"
+ "code": 50,
+ "name": "1.10",
+ "file": "SideHome-1.10.apk",
+ "sha256": "d49cde90c49cdd74110edec6e6f86e3d86f44efeb53a64c9cb11bb90dc40498d",
+ "notes": "• 위젯마다 배경 빼기 / 켜기"
 }
