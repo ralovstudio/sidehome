@@ -1,7 +1,7 @@
 {
- "code": 50,
- "name": "1.10",
- "file": "SideHome-1.10.apk",
- "sha256": "d49cde90c49cdd74110edec6e6f86e3d86f44efeb53a64c9cb11bb90dc40498d",
- "notes": "• 위젯마다 배경 빼기 / 켜기"
+ "code": 51,
+ "name": "1.11",
+ "file": "SideHome-1.11.apk",
+ "sha256": "826799fb05c18df4346f544cfb95d3f30d1096191882b66562d8b7c0b21390d1",
+ "notes": "• 배경 빼기: 날짜 칸, 일정, 버튼이 하얗게 되던 문제 수정"
 }
