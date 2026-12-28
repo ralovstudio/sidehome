@@ -1,7 +1,7 @@
 {
- "code": 53,
- "name": "1.13",
- "file": "SideHome-1.13.apk",
- "sha256": "ee71a33e13af025f455a466cd4f278b3709994efdb839ce2cf50d5e502ca7304",
- "notes": "• 위젯 최적화: 일정 종류를 알 수 있게 색을 살림"
+ "code": 54,
+ "name": "1.14",
+ "file": "SideHome-1.14.apk",
+ "sha256": "687114bf02a55008fb21dbd3d7c5feb68815299935acb97f624d20732316c09e",
+ "notes": "• 위젯 최적화: 일정 색을 원래 색 그대로"
 }
