@@ -1,7 +1,7 @@
 {
- "code": 48,
- "name": "1.8",
- "file": "SideHome-1.8.apk",
- "sha256": "ef2d8388b1a14ec97a31bee64a5a2d99b074092a298f9b1f851678548e461e31",
- "notes": "• 홈 위젯의 그림을 시간, 날짜와 같은 선에 맞춤\n• 홈 위젯 크기를 9/10로"
+ "code": 49,
+ "name": "1.9",
+ "file": "SideHome-1.9.apk",
+ "sha256": "6acff506a8dbcb7c74506c0e7b7d052409640f045476d83b47828d819fee6128",
+ "notes": "• 홈 위젯을 누를 때 깜빡이던 문제 수정"
 }
