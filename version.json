@@ -1,7 +1,7 @@
 {
- "code": 46,
- "name": "1.6",
- "file": "SideHome-1.6.apk",
- "sha256": "01cfba651fd08fda5d0ad6b1ed57883d7dfe4a9737b115828acd02de406ab20c",
- "notes": "• 홈 화면 날씨 아래에 위젯 하나 놓기: 바탕 꾹 누르기 > + 위젯\n• 오른쪽 아래 모서리를 끌어서 크기 조절"
+ "code": 47,
+ "name": "1.7",
+ "file": "SideHome-1.7.apk",
+ "sha256": "35f92f268fbd37997197ca4ac349c652705bf07e3e126a4921b9b3d319aa03ba",
+ "notes": "• 시간, 날짜, 날씨, 위젯의 왼쪽 시작선을 맞춤"
 }
