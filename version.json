@@ -1,7 +1,7 @@
 {
- "code": 54,
- "name": "1.14",
- "file": "SideHome-1.14.apk",
- "sha256": "687114bf02a55008fb21dbd3d7c5feb68815299935acb97f624d20732316c09e",
- "notes": "• 위젯 최적화: 일정 색을 원래 색 그대로"
+ "code": 55,
+ "name": "1.15",
+ "file": "SideHome-1.15.apk",
+ "sha256": "d98f2cec304bbc28a718e8ae5455d1320ad68d7e53e218a578079f076691c7d9",
+ "notes": "• 알림 숫자 확인 창에 하단 앱별 숫자 표시"
 }
